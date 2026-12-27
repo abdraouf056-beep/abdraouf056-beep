@@ -94,7 +94,6 @@ Hello! I'm **Abderraouf**, a developer and technology enthusiast from Algeria �
 
 | Project | Description |
 |---|---|
-| 🚗 Raouf Auto Pulse | Car Sales Website |
 | 📡 Network Monitoring Dashboard | Real Network Monitoring |
 | 🍽️ Golden Table | Restaurant Website |
 | 💻 C++ Applications | Programming Projects |
