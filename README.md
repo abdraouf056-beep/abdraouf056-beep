@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 # 👋 Hi, I'm Abderraouf!
@@ -62,6 +61,7 @@ Hello! I'm **Abderraouf**, a developer and technology enthusiast from Algeria �
 <p align="left">
 <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 <img src="https://img.shields.io/badge/Code::Blocks-000000?style=for-the-badge" alt="Code Blocks"/>
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
@@ -94,9 +94,10 @@ Hello! I'm **Abderraouf**, a developer and technology enthusiast from Algeria �
 
 | Project | Description |
 |---|---|
+
 | 📡 Network Monitoring Dashboard | Real Network Monitoring |
 | 🍽️ Golden Table | Restaurant Website |
-| 💻 C++ Applications | Programming Projects |
+| 💻 C++ Applications |
 
 ---
 
@@ -155,7 +156,5 @@ Hello! I'm **Abderraouf**, a developer and technology enthusiast from Algeria �
 ### 🚀 Learning Today, Building Tomorrow.
 
 🇩🇿 Made with passion in Algeria.
-
-</div>
 
 </div>
